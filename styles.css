@@ -1,0 +1,35 @@
+/*A class selector uses a dot(.)*/
+
+#color {
+  color: aqua;
+  padding: 12px 20px;
+  border: 1px;
+  border-radius: 200px;
+  font-size: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-row: auto;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: max-content;
+}
+
+.flex {
+  display: flex;
+  flex-direction: column;
+}
+#bg {
+  background-color: blue;
+}
+
+#hover {
+  align-items: center;
+}
+
+#img {
+  border-radius: 100px;
+  border-style: solid;
+  width: 100px;
+  height: 100px;
+}
